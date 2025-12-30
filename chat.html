@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat Me</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-dark text-light">
+
+<nav class="navbar navbar-dark bg-black px-3">
+  <span class="navbar-brand"><span class="brand">Chat</span> Me</span>
+  <span id="user" class="badge bg-warning text-dark"></span>
+</nav>
+
+<div class="online-box px-3 py-2 bg-black text-warning">
+  👥 Online:
+  <span id="onlineUsers"></span>
+</div>
+
+
+    <!-- Chat -->
+    <div class="col-md-9">
+      <div id="chatBox" class="chat-box"></div>
+
+      <div class="input-group p-3">
+        <input id="message" class="form-control rounded-pill" placeholder="Type message">
+        <button class="btn btn-warning rounded-pill ms-2" onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="firebase.js"></script>
+</body>
+</html>
